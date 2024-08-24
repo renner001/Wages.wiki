@@ -1,6 +1,6 @@
 The height of the wage is important for difficulty.
 
-#Configuration options
+# Configuration options
 Allow separate configurations for slaves, children, grown colonists.
 
 There are modded playthroughs with alien races or certrain "worker ideoligions". Those playthroughs should be supported through "manual configuration per pawn".
@@ -9,7 +9,7 @@ There are modded playthroughs with alien races or certrain "worker ideoligions".
 Manual overrides per individual pawns possible. Manual overides must be stored within the game component to be save specific.
 
 
-#Static Wages
+# Static Wages
 Static wages are easy to understand and configure. Every pawn wants the same wage indescriminate of anything
 
 #Growing wages
